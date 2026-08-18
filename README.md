@@ -1,3 +1,5 @@
+
+
 # rEFInd-mountain
 
 A clean mountain theme for the [rEFInd UEFI boot manager.](http://www.rodsbooks.com/refind/)
@@ -12,8 +14,7 @@ A clean mountain theme for the [rEFInd UEFI boot manager.](http://www.rodsbooks.
 
  2. Create a folder called `themes` inside it, if it doesn't already exist
 
- 3. Clone this repository into the `themes` directory.
+ 3. Clone this repository into the `themes` directory, for example: `git clone https://github.com/chrisae9/rEFInd-mountain.git`
 
  4. To enable the theme add `include themes/rEFInd-mountain/theme.conf` at the end of
     `refind.conf`.
-    
